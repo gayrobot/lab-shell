@@ -23,6 +23,12 @@ A page loads `tokens.css`, then `components/bundle.css`, then its own layer. See
 - **No font files.** The system names IBM Plex Sans, IBM Plex Mono and Inter (all SIL OFL), self-hosted. Until they're added, the stacks fall back to system fonts.
 - **Its README names a "buyer".** The lab's first reader is an interviewer.
 
+## Waiting for the next export
+
+Changes decided here that the artifact doesn't have yet. `README.md` isn't edited in this folder, because its checksum below has to match the export. Make each change in the artifact, export, update both copies, and remove it from this list.
+
+- **Agent names** (decided 2026-11-30, HR offboarding demo plan, D0). `README.md` says "The agent is always `lifecycle-agent`". It becomes: each agent is shown by its own name, and always carries the AGENT badge, in chat and in the service desk. The lifecycle lab's agent is `lifecycle-agent`. The HR offboarding demo's is `hr-offboarding-agent`, the first Claude Managed Agent in the demos. Until the export lands, pages follow this rule, not the README's sentence.
+
 ## Keeping it in step
 
 Two copies exist: this one and the helpdesk's. Change the design in the artifact, export, and update both in the same day, with matching checksums below. When a third consumer appears, or the copies drift once, move it to a small shared repo pinned from both, the way `demo-agent-governance` is shared.
